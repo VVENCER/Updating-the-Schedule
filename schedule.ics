@@ -6,62 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Пары Р-2
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-UID:9d0a40b3ff012a9e8b0c357e9e2e4fda@ostankino-r2
-DTSTAMP:20261221T112347Z
-DTSTART:20261218T064500Z
-DTEND:20261218T100000Z
-SUMMARY:Мастерство актёра (ауд. 34)
-LOCATION:Ауд. 34
-DESCRIPTION:Преподаватель: Седлецкий В.В.\nГруппа: Р-2\,Р-3\,Р-4\nАудитория: 34
-END:VEVENT
-BEGIN:VEVENT
-UID:9d0a40b3ff012a9e8b0c357e9e2e4fda@ostankino-r2
-DTSTAMP:20261221T112347Z
-DTSTART:20261218T064500Z
-DTEND:20261218T100000Z
-SUMMARY:Мастерство актёра (ауд. 34)
-LOCATION:Ауд. 34
-DESCRIPTION:Преподаватель: Седлецкий В.В.\nГруппа: Р-2\,Р-3\,Р-4\nАудитория: 34
-END:VEVENT
-BEGIN:VEVENT
-UID:9d0a40b3ff012a9e8b0c357e9e2e4fda@ostankino-r2
-DTSTAMP:20261221T112347Z
-DTSTART:20261218T064500Z
-DTEND:20261218T100000Z
-SUMMARY:Мастерство актёра (ауд. 34)
-LOCATION:Ауд. 34
-DESCRIPTION:Преподаватель: Седлецкий В.В.\nГруппа: Р-2\,Р-3\,Р-4\nАудитория: 34
-END:VEVENT
-BEGIN:VEVENT
-UID:5745d76a2b78b63c7818534a6e43a11c@ostankino-r2
-DTSTAMP:20261221T112347Z
-DTSTART:20261219T064500Z
-DTEND:20261219T100000Z
-SUMMARY:Современные информационные технологии (Онлайн)
-LOCATION:Онлайн
-DESCRIPTION:Преподаватель: Лабутин В.Б.\nГруппа: Р-2\, ЗР-2\, Ж-2\nАудитория: онлайн
-END:VEVENT
-BEGIN:VEVENT
-UID:5745d76a2b78b63c7818534a6e43a11c@ostankino-r2
-DTSTAMP:20261221T112347Z
-DTSTART:20261219T064500Z
-DTEND:20261219T100000Z
-SUMMARY:Современные информационные технологии (Онлайн)
-LOCATION:Онлайн
-DESCRIPTION:Преподаватель: Лабутин В.Б.\nГруппа: Р-2\, ЗР-2\, Ж-2\nАудитория: онлайн
-END:VEVENT
-BEGIN:VEVENT
-UID:5745d76a2b78b63c7818534a6e43a11c@ostankino-r2
-DTSTAMP:20261221T112347Z
-DTSTART:20261219T064500Z
-DTEND:20261219T100000Z
-SUMMARY:Современные информационные технологии (Онлайн)
-LOCATION:Онлайн
-DESCRIPTION:Преподаватель: Лабутин В.Б.\nГруппа: Р-2\, ЗР-2\, Ж-2\nАудитория: онлайн
-END:VEVENT
-BEGIN:VEVENT
 UID:ef3f0308ef3a77611c69a4b4da1a37e7@ostankino-r2
-DTSTAMP:20261221T112347Z
+DTSTAMP:20261221T194332Z
 DTSTART:20261221T083000Z
 DTEND:20261221T100000Z
 SUMMARY:Теория и практика монтажа гр№1 (ауд. 45)
@@ -70,7 +16,7 @@ DESCRIPTION:Преподаватель: Паркин А.В.\nГруппа: Р-2 
 END:VEVENT
 BEGIN:VEVENT
 UID:74a56d52db6211cd4362ab00a13f2332@ostankino-r2
-DTSTAMP:20261221T112347Z
+DTSTAMP:20261221T194332Z
 DTSTART:20261221T103000Z
 DTEND:20261221T120000Z
 SUMMARY:Теория и практика монтажа гр№1 (ауд. 45)
@@ -79,7 +25,7 @@ DESCRIPTION:Преподаватель: Паркин А.В.\nГруппа: Р-2 
 END:VEVENT
 BEGIN:VEVENT
 UID:320417b74411d9044bc06a9efb46af81@ostankino-r2
-DTSTAMP:20261221T112347Z
+DTSTAMP:20261221T194332Z
 DTSTART:20261221T121500Z
 DTEND:20261221T134500Z
 SUMMARY:Теория и практика монтажа гр№2 (ауд. 45)
@@ -88,11 +34,38 @@ DESCRIPTION:Преподаватель: Паркин А.В.\nГруппа: Р-2 
 END:VEVENT
 BEGIN:VEVENT
 UID:e7300b54a2eb76a718530274a574fabf@ostankino-r2
-DTSTAMP:20261221T112347Z
+DTSTAMP:20261221T194332Z
 DTSTART:20261221T140000Z
 DTEND:20261221T153000Z
 SUMMARY:Теория и практика монтажа гр№2 (ауд. 45)
 LOCATION:Ауд. 45
 DESCRIPTION:Преподаватель: Паркин А.В.\nГруппа: Р-2  подгруппа2\nАудитория: 45
+END:VEVENT
+BEGIN:VEVENT
+UID:40d6171c6620e69012734e71ebbae76e@ostankino-r2
+DTSTAMP:20261221T194332Z
+DTSTART:20261222T064500Z
+DTEND:20261222T100000Z
+SUMMARY:Мастерство актёра (ауд. 11)
+LOCATION:Ауд. 11
+DESCRIPTION:Преподаватель: Седлецкий Г.Г.\nГруппа: Р-2\nАудитория: 11
+END:VEVENT
+BEGIN:VEVENT
+UID:75bf27c84c70e2282315b68864c3b67d@ostankino-r2
+DTSTAMP:20261221T194332Z
+DTSTART:20261222T103000Z
+DTEND:20261222T120000Z
+SUMMARY:Мастерство режиссера кино- и телефильма (ауд. 44)
+LOCATION:Ауд. 44
+DESCRIPTION:Преподаватель: Захаренков А.Г.\nГруппа: Р-2\nАудитория: 44
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b5d0f6c5d298e16a43fbde66cde2c7@ostankino-r2
+DTSTAMP:20261221T194332Z
+DTSTART:20261222T121500Z
+DTEND:20261222T134500Z
+SUMMARY:Мастерство режиссера кино- и телефильма (ауд. 44)
+LOCATION:Ауд. 44
+DESCRIPTION:Преподаватель: Захаренков А.Г.\nГруппа: Р-2\nАудитория: 44
 END:VEVENT
 END:VCALENDAR
