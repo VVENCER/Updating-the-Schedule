@@ -6,30 +6,66 @@ METHOD:PUBLISH
 X-WR-CALNAME:Пары Р-2
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-UID:48259483a9abf0d3da99f7b47999c394@ostankino-r2
-DTSTAMP:20261224T193440Z
-DTSTART:20261224T083000Z
-DTEND:20261224T100000Z
-SUMMARY:Правоведение\, зачет (ауд. 46)
-LOCATION:Ауд. 46
-DESCRIPTION:Преподаватель: Кубиевич С.В.\nГруппа: Р-2\nАудитория: 46
+UID:bb9178a1212202542798602a16c56828@ostankino-r2
+DTSTAMP:20261226T104457Z
+DTSTART:20261226T064500Z
+DTEND:20261226T100000Z
+SUMMARY:Современные информационные технологии\, зачет (Онлайн)
+LOCATION:Онлайн
+DESCRIPTION:Преподаватель: Лабутин В.Б.\nГруппа: Р-2\, ЗР-2\, Ж-2\nАудитория: онлайн
 END:VEVENT
 BEGIN:VEVENT
-UID:0e1363256bb7974525cb8e298b0ea405@ostankino-r2
-DTSTAMP:20261224T193440Z
-DTSTART:20261224T103000Z
-DTEND:20261224T120000Z
-SUMMARY:Иностранный язык\, зачет (ауд. 44)
-LOCATION:Ауд. 44
-DESCRIPTION:Преподаватель: Ямаева А.И.\nГруппа: PR-2 \, Р-2\nАудитория: 44
+UID:bb9178a1212202542798602a16c56828@ostankino-r2
+DTSTAMP:20261226T104457Z
+DTSTART:20261226T064500Z
+DTEND:20261226T100000Z
+SUMMARY:Современные информационные технологии\, зачет (Онлайн)
+LOCATION:Онлайн
+DESCRIPTION:Преподаватель: Лабутин В.Б.\nГруппа: Р-2\, ЗР-2\, Ж-2\nАудитория: онлайн
 END:VEVENT
 BEGIN:VEVENT
-UID:0e1363256bb7974525cb8e298b0ea405@ostankino-r2
-DTSTAMP:20261224T193440Z
-DTSTART:20261224T103000Z
-DTEND:20261224T120000Z
-SUMMARY:Иностранный язык\, зачет (ауд. 44)
-LOCATION:Ауд. 44
-DESCRIPTION:Преподаватель: Ямаева А.И.\nГруппа: PR-2 \, Р-2\nАудитория: 44
+UID:bb9178a1212202542798602a16c56828@ostankino-r2
+DTSTAMP:20261226T104457Z
+DTSTART:20261226T064500Z
+DTEND:20261226T100000Z
+SUMMARY:Современные информационные технологии\, зачет (Онлайн)
+LOCATION:Онлайн
+DESCRIPTION:Преподаватель: Лабутин В.Б.\nГруппа: Р-2\, ЗР-2\, Ж-2\nАудитория: онлайн
+END:VEVENT
+BEGIN:VEVENT
+UID:de196a36aa9f877a8b3661a65a8d428e@ostankino-r2
+DTSTAMP:20261226T104457Z
+DTSTART:20261228T083000Z
+DTEND:20261228T100000Z
+SUMMARY:Теория и практика монтажа гр№1 (ауд. 42А)
+LOCATION:Ауд. 42А
+DESCRIPTION:Преподаватель: Паркин А.В.\nГруппа: Р-2 подгруппа 1\nАудитория: 42А
+END:VEVENT
+BEGIN:VEVENT
+UID:d2992008bcee82efcf8d5da21dbcdb77@ostankino-r2
+DTSTAMP:20261226T104457Z
+DTSTART:20261228T103000Z
+DTEND:20261228T120000Z
+SUMMARY:Теория и практика монтажа гр№1 (ауд. 42А)
+LOCATION:Ауд. 42А
+DESCRIPTION:Преподаватель: Паркин А.В.\nГруппа: Р-2 (12) подгруппа 1\nАудитория: 42А
+END:VEVENT
+BEGIN:VEVENT
+UID:3b2c59cfe6a364e4c6caa040f4aaef18@ostankino-r2
+DTSTAMP:20261226T104457Z
+DTSTART:20261228T121500Z
+DTEND:20261228T134500Z
+SUMMARY:Теория и практика монтажа гр№2 (ауд. 42А)
+LOCATION:Ауд. 42А
+DESCRIPTION:Преподаватель: Паркин А.В.\nГруппа: Р-2  подгруппа2\nАудитория: 42А
+END:VEVENT
+BEGIN:VEVENT
+UID:a7267de2bcd5eb36748c432db3b1df6e@ostankino-r2
+DTSTAMP:20261226T104457Z
+DTSTART:20261228T140000Z
+DTEND:20261228T153000Z
+SUMMARY:Теория и практика монтажа гр№2 (ауд. 42А)
+LOCATION:Ауд. 42А
+DESCRIPTION:Преподаватель: Паркин А.В.\nГруппа: Р-2 подгруппа2\nАудитория: 42А
 END:VEVENT
 END:VCALENDAR
